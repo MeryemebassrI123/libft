@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isprint.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mbassri <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: mbassri <mbassri@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 16:46:24 by mbassri           #+#    #+#             */
 /*   Updated: 2026/12/16 09:44:20 by mbassri          ###   ########.fr       */

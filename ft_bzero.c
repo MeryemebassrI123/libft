@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_bzero.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mbassri <mbassri@student.42.fr>            +#+  +:+       +#+        */
+/*   By: mbassri <mbassri@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/23 15:18:12 by mbassri           #+#    #+#             */
 /*   Updated: 2026/12/10 18:01:02 by mbassri          ###   ########.fr       */

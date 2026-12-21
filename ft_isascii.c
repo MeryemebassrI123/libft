@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isascii.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mbassri <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: mbassri <mbassri@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 12:37:46 by mbassri           #+#    #+#             */
 /*   Updated: 2026/10/15 22:02:52 by mbassri          ###   ########.fr       */

@@ -15,7 +15,7 @@
 char	*ft_strtrim(char const *s1, char const *set)
 {
 	size_t	i;
-	int		j;
+	size_t	j;
 
 	if (!s1 || !set)
 		return (NULL);
@@ -23,7 +23,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 	j = ft_strlen(s1);
 	while (s1[i] && ft_strchr(set, s1[i]))
 		i++;
-	if (i >= ft_strlen(s1))
+	if (i == ft_strlen(s1))
 		return (ft_strdup(""));
 	while (ft_strchr(set, s1[j - 1]))
 		j--;

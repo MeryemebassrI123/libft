@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isdigit.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mbassri <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: mbassri <mbassri@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 23:25:40 by mbassri           #+#    #+#             */
 /*   Updated: 2026/12/07 20:12:58 by mbassri          ###   ########.fr       */

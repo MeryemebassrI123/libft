@@ -62,26 +62,6 @@ Then compile your program against the library:
 cc -Wall -Wextra -Werror main.c libft.a
 ```
 
-Small example:
-
-```c
-#include <stdio.h>
-#include <stdlib.h>
-#include "libft.h"
-
-int	main(void)
-{
-	char	*s;
-
-	s = ft_strjoin("Hello ", "world");
-	if (!s)
-		return (1);
-	printf("%s (%zu characters)\n", s, ft_strlen(s));
-	free(s);
-	return (0);
-}
-```
-
 ### Testing
 
 The test programs are not part of the submission. To check a function, write a small

@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcpy.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mbassri <marvin@42.fr>                     +#+  +:+       +#+        */
+/*   By: mbassri <mbassri@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:31:24 by mbassri           #+#    #+#             */
 /*   Updated: 2026/12/10 17:42:18 by mbassri          ###   ########.fr       */

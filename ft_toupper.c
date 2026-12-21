@@ -6,10 +6,9 @@
 /*   By: mbassri <mbassri@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 17:44:56 by mbassri           #+#    #+#             */
-/*   Updated: 2026/12/10 17:55:05 by mbassri          ###   ########.fr       */
+/*   Updated: 2026/12/18 22:52:07 by mbassri          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 #include "libft.h"
 
 int	ft_toupper(int c)

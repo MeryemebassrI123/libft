@@ -6,7 +6,7 @@
 /*   By: mbassri <mbassri@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 11:44:50 by mbassri           #+#    #+#             */
-/*   Updated: 2026/12/16 11:45:01 by mbassri          ###   ########.fr       */
+/*   Updated: 2026/12/18 22:56:54 by mbassri          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,8 +14,8 @@
 
 int	ft_atoi(const char *nptr)
 {
-	int sign;
-	long result;
+	int		sign;
+	long	result;
 
 	sign = 1;
 	result = 0;
