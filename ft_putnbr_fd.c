@@ -6,16 +6,11 @@
 /*   By: mbassri <mbassri@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 12:37:41 by mbassri           #+#    #+#             */
-/*   Updated: 2026/12/16 12:37:55 by mbassri          ###   ########.fr       */
+/*   Updated: 2026/12/22 19:48:13 by mbassri          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-
-void	ft_putchar_fd(char c, int fd)
-{
-	write(fd, &c, 1);
-}
 
 void	ft_putnbr_fd(int n, int fd)
 {
